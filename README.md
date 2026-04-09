@@ -1,4 +1,4 @@
-# 🧠 TP — EXERCICES AVANCÉS PERFORMANCE TESTING
+# 🧠 EXERCICES AVANCÉS PERFORMANCE TESTING
 
 ## 🎯 Objectif
 Comprendre et distinguer :
@@ -9,7 +9,7 @@ Comprendre et distinguer :
 
 ---
 
-# 🔥 EXERCICE 1 — ANALYSE SCÉNARIO
+# 🔥 EXERCICE 1 - ANALYSE SCÉNARIO
 
 ## Contexte
 Tu développes une application de quiz.
@@ -46,7 +46,7 @@ Justification :
 
 ---
 
-# 🔥 EXERCICE 2 — ANALYSE DE PERFORMANCE
+# 🔥 EXERCICE 2 - ANALYSE DE PERFORMANCE
 
 ## Données
 
@@ -75,7 +75,7 @@ Réponse :
 
 ---
 
-# 🔥 EXERCICE 3 — ASSOCIATION
+# 🔥 EXERCICE 3 - ASSOCIATION
 
 Associe chaque test à son type :
 
@@ -95,7 +95,7 @@ Pourquoi :
 
 ---
 
-# 🔥 EXERCICE 4 — DEBUG
+# 🔥 EXERCICE 4 - DEBUG
 
 ## Résultats
 
@@ -124,7 +124,7 @@ Réponse :
 
 ---
 
-# 🔥 EXERCICE 5 — PIÈGE
+# 🔥 EXERCICE 5 - PIÈGE
 
 ## Contexte
 
@@ -150,7 +150,7 @@ Réponse :
 
 ---
 
-# 🔥 EXERCICE 6 — CAS RÉEL
+# 🔥 EXERCICE 6 - CAS RÉEL
 
 ## Contexte
 
@@ -175,7 +175,7 @@ Réponse :
 
 ---
 
-# 🔥 EXERCICE 7 — CONCEPTION
+# 🔥 EXERCICE 7 - CONCEPTION
 
 Crée tes propres scénarios :
 
